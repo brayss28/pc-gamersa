@@ -1,0 +1,155 @@
+body {
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    background: #000 !important;
+}
+
+.navbar .nav-link,
+.navbar-brand {
+    color: #00ffcc !important;
+    font-weight: bold;
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+                url('img/pc.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenido-hero {
+    text-align: center;
+}
+
+.contenido-hero h1 {
+    font-size: 3rem;
+    animation: subir 1.5s ease;
+}
+
+@keyframes subir {
+    from {opacity:0; transform: translateY(40px);}
+    to {opacity:1; transform: translateY(0);}
+}
+
+section {
+    padding: 80px 0;
+}
+
+h2 {
+    text-align: center;
+    color: #00ffcc;
+    margin-bottom: 40px;
+}
+
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    width: 260px;
+    background: #111;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.card img {
+    height: 280px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00ffcc;
+}
+
+.contacto {
+    background: #000;
+}
+
+.formulario {
+    max-width: 400px;
+    margin: auto;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    font-size: 28px;
+    padding: 15px;
+    border-radius: 50%;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% {transform: scale(1);}
+    50% {transform: scale(1.1);}
+    100% {transform: scale(1);}
+}
+
+.card img {
+    transition: transform 0.5s ease;
+}
+
+.card:hover img {
+    transform: scale(1.1) rotate(2deg);
+}
+
+.card img {
+    height: 280px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    animation: flotarImg 4s ease-in-out infinite;
+}
+
+.card:hover img {
+    transform: scale(1.1) rotate(2deg);
+}
+
+@keyframes flotarImg {
+    0% {transform: translateY(0);}
+    50% {transform: translateY(-10px);}
+    100% {transform: translateY(0);}
+}
+.sobre-texto {
+    font-family: 'Poppins', sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: auto;
+    color: #ddd;
+}
+.card h5,
+.card p {
+    text-shadow: 0 0 5px rgba(0,0,0,0.8);
+}
+.card-body h5 {
+    color: #ffffff; /* título blanco */
+    font-weight: bold;
+}
+
+.card-body p {
+    color: #dddddd; /* texto más claro */
+}
+
+.card-body strong {
+    color: #00ffcc; /* precio resaltado */
+    font-size: 18px;
+}

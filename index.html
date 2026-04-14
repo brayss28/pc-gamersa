@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PC Gamer Store</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top shadow">
+<div class="container">
+
+<a class="navbar-brand" href="#">PC GAMER</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+<li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+<li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+<li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+</ul>
+</div>
+
+</div>
+</nav>
+
+<header class="hero">
+<div class="contenido-hero">
+<h1>PC Gamer de Alto Rendimiento</h1>
+<p>Potencia extrema para gaming profesional</p>
+<a href="#productos" class="btn btn-success mt-3">Ver equipos</a>
+</div>
+</header>
+
+<section id="nosotros" class="container">
+<h2>Sobre Nosotros</h2>
+<p class="text-center sobre-texto">
+Somos una tienda especializada en PCs gamer de alto rendimiento. 
+Ofrecemos equipos diseñados para videojuegos exigentes, streaming y creación de contenido, 
+garantizando potencia, calidad y una experiencia fluida en todo momento.
+</p>
+<section class="container text-center">
+<h2>¿Por qué elegirnos?</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+<h4>⚡ Alto Rendimiento</h4>
+<p>Equipos diseñados para correr juegos en ultra calidad sin lag.</p>
+</div>
+
+<div class="col-md-4">
+<h4>🎮 Experiencia Gamer</h4>
+<p>Componentes optimizados para gaming competitivo y streaming.</p>
+</div>
+
+<div class="col-md-4">
+<h4>🔧 Personalización</h4>
+<p>PCs configurables según tus necesidades y presupuesto.</p>
+</div>
+
+</div>
+</section>
+
+<section id="productos" class="container">
+<h2>Equipos Gamer</h2>
+
+<div class="contenedor">
+
+<div class="card">
+<img src="img/pcgamer.1.webp" alt="PC Gamer 1">
+<div class="card-body">
+<h5>PC Gamer RTX 4060</h5>
+<p>Equipo potente con gráficos avanzados ideal para juegos actuales.</p>
+<strong>$1,200</strong>
+</div>
+</div>
+
+<div class="card">
+<img src="img/pcgamer.2.png" alt="PC Gamer 2">
+<div class="card-body">
+<h5>PC Gamer RTX 4070</h5>
+<p>Alto rendimiento para gaming competitivo y streaming.</p>
+<strong>$1,500</strong>
+</div>
+</div>
+
+<div class="card">
+<img src="img/pcgamer.3.webp" alt="PC Gamer 3">
+<div class="card-body">
+<h5>PC Gamer RTX 4080</h5>
+<p>Máxima potencia gráfica para juegos en ultra calidad.</p>
+<strong>$2,000</strong>
+</div>
+</div>
+
+<div class="card">
+<img src="img/pcgamer.4.jpg" alt="PC Gamer 4">
+<div class="card-body">
+<h5>PC Gamer RGB</h5>
+<p>Diseño moderno con iluminación RGB personalizable.</p>
+<strong>$1,300</strong>
+</div>
+</div>
+
+<div class="card">
+<img src="img/pcgamer.5.jpg" alt="PC Gamer 5">
+<div class="card-body">
+<h5>PC Streaming Pro</h5>
+<p>Optimizada para streamers y creadores de contenido.</p>
+<strong>$1,700</strong>
+</div>
+</div>
+
+</div>
+</section>
+
+
+<section class="container text-center">
+<h2>Opiniones de Clientes</h2>
+
+<p>"La mejor PC que he comprado, corre todo en ultra 🔥"</p>
+<p><strong>- Cliente Gamer</strong></p>
+
+<p>"Perfecta para streaming, sin caídas de FPS"</p>
+<p><strong>- Streamer</strong></p>
+
+</section>
+
+
+ <section id="contacto" class="contacto">
+<div class="container">
+<h2>Contacto</h2>
+
+<form class="formulario">
+<input type="text" class="form-control mb-3" placeholder="Ejm: Brayan">
+<input type="email" class="form-control mb-3" placeholder="correo@gmail.com">
+<textarea class="form-control mb-3" placeholder="Mensaje"></textarea>
+<button class="btn btn-success w-100">Enviar</button>
+</form>
+
+</div>
+</section>
+
+
+<footer class="text-center p-4">
+<p>Mandanos mensaje en whatsapp</p>
+</footer>
+
+
+<a href="https://wa.me/51973023919" class="whatsapp">💬</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+
+const elementos = document.querySelectorAll('.oculto');
+
+const mostrarScroll = () => {
+    elementos.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        const visible = window.innerHeight - 100;
+
+        if (top < visible) {
+            el.classList.add('mostrar');
+        }
+    });
+};
+
+window.addEventListener('scroll', mostrarScroll);
+
+window.addEventListener('scroll', function() {
+    const navbar = document.querySelector('.navbar');
+    navbar.classList.toggle('scrolled', window.scrollY > 50);
+});
+</script>
+
+</body>
+</html>
